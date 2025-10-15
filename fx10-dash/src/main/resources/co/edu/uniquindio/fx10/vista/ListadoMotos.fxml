@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.fx10.controlador.ListadoMotosController">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+
+    <Label text="Listado de Motos Registradas" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="tablaMotos" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn text="Placa" fx:id="colPlaca" prefWidth="100"/>
+            <TableColumn text="Marca" fx:id="colMarca" prefWidth="150"/>
+            <TableColumn text="Modelo" fx:id="colModelo" prefWidth="100"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10">
+        <Button text="Eliminar Moto Seleccionada" onAction="#onEliminarMoto" style="-fx-background-color: #ff4444; -fx-text-fill: white;"/>
+        <Button text="Volver al Dashboard" onAction="#onCancelar"/>
+    </HBox>
+</VBox>

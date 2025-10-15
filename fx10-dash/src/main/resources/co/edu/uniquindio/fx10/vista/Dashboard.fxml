@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox fx:id="contenedorPrincipal" spacing="20" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.fx10.controlador.DashboardController">
+    <padding><Insets top="40" right="40" bottom="40" left="40"/></padding>
+
+    <Label fx:id="lblTitulo" text="Sistema de Gestión de Motos" style="-fx-font-size: 24; -fx-font-weight: bold;"/>
+
+    <VBox spacing="15" alignment="CENTER">
+        <Label text="Seleccione una opción:" style="-fx-font-size: 14;"/>
+
+        <HBox spacing="20" alignment="CENTER">
+            <Button text="Crear Nueva Moto" fx:id="btnCrearMoto" onAction="#onCrearMoto"
+                    style="-fx-font-size: 14; -fx-pref-width: 150; -fx-pref-height: 40;"/>
+
+            <Button text="Ver Listado de Motos" fx:id="btnVerMotos" onAction="#onVerMotos"
+                    style="-fx-font-size: 14; -fx-pref-width: 150; -fx-pref-height: 40;"/>
+        </HBox>
+    </VBox>
+</VBox>
